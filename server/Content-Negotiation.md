@@ -19,6 +19,11 @@ Features packed in 1KB:
  - Capture and decode parameters, eg. `text/html; charset=UTF-8`
  - Decode [RFC 8187][] extended notation, eg. `text/html; title*=utf-8'en'%C2%A3%20rates`
 
+> Although [accept.js](https://github.com/litejs/litejs/blob/main/accept.js)
+> is bundled into LiteJS package,
+> it does not have any dependencies and
+> it can be used as stand-alone even in a browser.
+
 
 Api
 ---
@@ -39,11 +44,6 @@ accept(availableTypes[, priorityRule]) -> function
 
 Usage
 -----
-
-Although [accept.js](https://github.com/litejs/litejs/blob/main/accept.js)
-is bundled into LiteJS package,
-it does not have any dependencies and
-it can be used even in browser.
 
 ```javascript
 var accept = require("litejs/accept").accept
