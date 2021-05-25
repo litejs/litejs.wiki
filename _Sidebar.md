@@ -4,9 +4,9 @@
  1. [[Query String|Query-String]]
  1. [[Hash vs Push URLs|Hash-vs-Push-URLs]]
 
-### [[UI - build your frontend|UI]]
-
 ### [[Server - build your backend|Server]]
 
-### [[API Reference|api]]
+### [UI](https://github.com/litejs/ui/wiki)
+
+### [Command line tool](https://github.com/litejs/cli/wiki)
 

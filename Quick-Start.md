@@ -1,7 +1,9 @@
 
+[LiteJS]: https://github.com/litejs/litejs
+[CLI]: https://github.com/litejs/cli
 [npm]: https://docs.npmjs.com/getting-started/installing-node
 
-This guide will show you how to build a simple app using LiteJS from scratch.
+This guide will show you how to build a simple app using [LiteJS][] from scratch.
 
 1. [Install LiteJS command line tools](#1-install-litejs-command-line-tools).
 2. [Create a new application](#2-create-a-new-application).
@@ -14,13 +16,15 @@ This guide will show you how to build a simple app using LiteJS from scratch.
 
 ## 1. Install LiteJS command line tools
 
-Install `@litejs/cli` as a global package using [npm][] to get command line utility `lj`.
+Install [@litejs/cli][CLI] as a global package using [npm][] to get command line utility `lj`  
+(or install as `devDependencies` and prefix all `lj` commands with `npx`).
+
 
 ```sh
 npm install -g @litejs/cli
 ```
 
- - You can run `lj` on your command line to find out more about commands.
+ - Run `lj` on your command line to find out more about commands.
 
 
 ## 2. Create a new application
@@ -77,12 +81,12 @@ index c12b21d..92bd722 100644
 +/ ╭─────────────────╼ plugin `el` declares a new reusable element tag
 +/ │   ╭─────────────╼ custom element tag name for later use
 +/╭┤ ╭─┴╮
-+@el menu
++%el menu
 +       nav.menu
 +               ul
 +                       li>a[href="#"] Home
 +
- @view home #body
+ %view home #body
 +       menu
         p Hello World
 ```
@@ -103,7 +107,7 @@ index 92bd722..2f6d1e6 100644
                         li>a[href="#"] Home
 +                       li>a[href="#about"] About
  
- @view home #body
+ %view home #body
         menu
         p Hello World
  
@@ -111,7 +115,7 @@ index 92bd722..2f6d1e6 100644
 +/  │     ╭──────────╼ route, this view is accessible from #about or `/about` url
 +/  │     │     ╭────╼ parent view route where this view will be mounted
 +/╭─┴╮ ╭──┴╮ ╭──┴╮
-+@view about #body
++%view about #body
 +       menu
 +       p About page
 +
