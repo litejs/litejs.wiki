@@ -4,7 +4,7 @@ translations,
 plurals,
 date and number format.
 
- - Number extension starts with `#` or `+`
+ - [Number extension](#numbers) starts with `#` or `+`
  - Plural extension starts with `*`
  - Date extension starts with `@`
  - Pick extension starts with `?`
@@ -60,4 +60,24 @@ i18n.number(.80, "#/4")    // "¾"
 i18n.number(1.8,  "#/5")   // "1⅘"
 ```
 
+## Numbers
+
+Number format pattern:
+
+ - must always contain a number to specify rounding  
+   Correct: `#.1`, `#.05` Invalid: `#.0`, `#.##`
+ - defines a decimal separator with last and once occurring `[.,]`  
+   Eg. `#.01`, `0,01`
+ - defines a thousands separator with `[ .,_·]`  
+   Eg. `#,###.01`, `#,###_##'##1.`
+ - is split by `;` to specify optional options
+   `pattern;nan;negPattern;zero;Infinity;-Infinity;roundPoint`  
+    - nan defaults to `-`  
+      Example `#.05;𝄪`
+    - negPattern defaults to `-pattern` and single `#` represents default pattern  
+      Example `#,###.05 ;;(#)`
+    - roundPoint can be a number from 0 to 1
+      `0 = Math.floor`, `1 = Math.ceil`
+
+See [tests](../blob/main/test/i18n-number.js) for more examples.
 
