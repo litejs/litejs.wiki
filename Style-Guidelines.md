@@ -124,7 +124,7 @@ CSS Style Guide
  - No preprocessor.
    <a name="ref-2" href="#note-2"><sup>[2]</sup></a>
  - No Media Queries.
-   Enviroment classes set by JavaScript is simpler.
+   Environment classes set by JavaScript are simpler.
 
 
 ```css
@@ -157,12 +157,12 @@ Commit Message Guide
 scope: Capitalized summary up to 50 chars
 
 More detailed explanation after a blank line.
+Explain why you made the changes, what changed are in the diff.
 Wrap it to about 72 characters or so.
 
- - Use imperative present tense in the subject line.  
-   `Add something`, not `Adding something` or `Added something`.
- - Prefix the subject with a common verb.  
-   Add, Remove, Fix, Update, Polish, Refactor, Release, and so on.
+ - Use the imperative, present tense: `Add`, not `Adding` or `Added`.
+ - Specify the type of commit with a common verb in subject.  
+   Add, Document, Fix, Polish, Refactor, Remove, Update, Test, and so on.
  - Start the subject with `! ` to mark breaking changes:  
    ! Rewrite public api  
    ! ui: Use localStorage for session id  
@@ -177,7 +177,7 @@ BREAKING:
 
 Fix: #123
 Resolve: #124
-See also: #123
+See also: litejs/ui#1
 
 Signed-off-by: Me me@example.com
 ```
@@ -187,7 +187,9 @@ Workflow
 --------
 
  - Rebase before pushing.
- - One commit should do just one thing.
+ - One commit should do just one thing.  
+   With a small bugfix and a refactor in one commit
+   you lose the refactor in case of revert the bugfix.
  - Commit often, perfect later, publish once.
  - Use the same name and email address for all commits.
  - Do not change published history.
@@ -251,4 +253,5 @@ so that it's easier to track down where a fault occurs.
 
 > <a name="note-1" href="#ref-1"><sup>[1]</sup> ↵</a> With tabs everyone can decide their own indentation level. I like tab width 8.  
 > <a name="note-2" href="#ref-2"><sup>[2]</sup> ↵</a> Final CSS size and performance is more important than small and cool source files.
+
 
