@@ -1,11 +1,13 @@
 
 [LiteJS]: https://github.com/litejs/litejs
+[UI-wiki]: https://github.com/litejs/ui/wiki
+[Build]: https://github.com/litejs/cli/wiki/Build
 [CLI]: https://github.com/litejs/cli
 [npm]: https://docs.npmjs.com/getting-started/installing-node
 
 This guide will show you how to build a simple app using [LiteJS][] from scratch.
 
-1. [Install LiteJS command line tools](#1-install-litejs-command-line-tools).
+1. [Installation](#1-installation).
 2. [Create a new application](#2-create-a-new-application).
 3. [Write a new UI component](#3-write-a-new-ui-component).
 4. [Declare a new page](#4-declare-a-new-page).
@@ -14,9 +16,11 @@ This guide will show you how to build a simple app using [LiteJS][] from scratch
 5. [Combine and minimize UI files](#5-combine-and-minimize-ui-files).
 
 
-## 1. Install LiteJS command line tools
+## 1. Installation
 
-Install [@litejs/cli][CLI] as a global package using [npm][] to get command line utility `lj`  
+> Prerequisites: [Node.js](https://nodejs.org/), [Git](https://git-scm.com/), terminal.
+
+Install [LiteJS command line tool][CLI] as a global package using [npm][] to get command line utility `lj`  
 (or install as `devDependencies` and prefix all `lj` commands with `npx`).
 
 
@@ -125,7 +129,7 @@ index 92bd722..2f6d1e6 100644
 ## 5. Combine and minimize UI files
 
 To speed up your new UI even more,
-use [[LiteJS build tool|Build]]
+use LiteJS [build tool][Build]
 to minimize and combine `html`, `js` and `css` files.
 
 ```sh
@@ -136,5 +140,5 @@ lj build
 
 ---
 
-> Read more about writing [[UI]] and [[backend|Server]].
+> Read more about writing [UI][UI-wiki] and [[backend|Server]].
 
