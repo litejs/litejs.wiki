@@ -163,9 +163,17 @@ Wrap it to about 72 characters or so.
    `Add something`, not `Adding something` or `Added something`.
  - Prefix the subject with a common verb.  
    Add, Remove, Fix, Update, Polish, Refactor, Release, and so on.
+ - Start the subject with `! ` to mark breaking changes:  
+   ! Rewrite public api  
+   ! ui: Use localStorage for session id  
+   ! ui/sync: Replace http api with websocket
  - Do not end the subject line with a period.
  - Lists can be used for more than a one item.
  - Put issue tracker references to the bottom of body.
+
+BREAKING:
+ - List all breaking changes in commit.
+ - Replace `@` with `%` for plugins.
 
 Fix: #123
 Resolve: #124
