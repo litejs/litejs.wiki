@@ -15,7 +15,7 @@ General Style Guide
 -------------------
 
  - Indent with tabs, align with spaces.
-   <sup><a name="ref-1" href="#note-1">[1]</a></sup>
+   <a name="ref-1" href="#note-1"><sup>[1]</sup></a>
  - Use no more than 5 levels of indentation.
    If you need more you should fix your code.
  - Limit lines to 80 characters.
@@ -122,7 +122,7 @@ CSS Style Guide
  - Use class names that are as short as possible but as long as necessary.  
    E.g. `.nav` not `.navigation`.
  - No preprocessor.
-   <sup><a name="ref-2" href="#note-2">[2]</a></sup>
+   <a name="ref-2" href="#note-2"><sup>[2]</sup></a>
  - No Media Queries.
    Enviroment classes set by JavaScript is simpler.
 
