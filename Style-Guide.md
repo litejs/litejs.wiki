@@ -163,23 +163,26 @@ Wrap it to about 72 characters or so.
  - Use the imperative, present tense: `Add`, not `Adding` or `Added`.
  - Specify the type of commit with a common verb in subject.  
    Add, Document, Fix, Polish, Refactor, Remove, Update, Test, and so on.
+ - Use optional `scope` to narrow down the working area.  
+   build, ci, docs, style, test, ui/form
  - Start the subject with `! ` to mark breaking changes:  
    ! Rewrite public api  
    ! ui: Use localStorage for session id  
    ! ui/sync: Replace http api with websocket
  - Do not end the subject line with a period.
- - Lists can be used for more than a one item.
+ - Use lists for more than one item.
  - Put issue tracker references to the bottom of body.
 
-BREAKING:
+BREAKING CHANGES:
  - List all breaking changes in commit.
  - Replace `@` with `%` for plugins.
 
 Fix: #123
 Resolve: #124
-See also: litejs/ui#1
-
-Signed-off-by: Me me@example.com
+Signed-off-by: Alice <alice@example.com>
+Reviewed-by: Bob <bob@example.com>
+See-also: fe3187489d69 (Subject of related commit)
+See-also: litejs/ui#1
 ```
 
 
