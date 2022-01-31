@@ -4,7 +4,7 @@
 [RFC 8187]: http://tools.ietf.org/html/rfc8187
 
 Choose the best-suited content to the client
-using provided HTTP [content negotiation][] headers.
+using HTTP [content negotiation][] headers.
 
 > HTTP/1.1 defines
 > [Accept](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Language),
@@ -13,7 +13,7 @@ using provided HTTP [content negotiation][] headers.
 > [Accept-Language](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Language)
 
 
-Features packed in 1KB:
+## Features packed in 1KB
 
  - Accept [quality value](https://developer.mozilla.org/en-US/docs/Glossary/Quality_values)
  - Capture and decode parameters, eg. `text/html; charset=UTF-8`
@@ -25,8 +25,7 @@ Features packed in 1KB:
 > it can be used as stand-alone even in a browser.
 
 
-Api
----
+## Api
 
 accept(availableTypes[, priorityRule]) -> function
 
@@ -42,8 +41,7 @@ accept(availableTypes[, priorityRule]) -> function
     - `"||m.q===l.q&&l.match>m.match"` - use alphabetical order
 
 
-Usage
------
+## Usage
 
 ```javascript
 var accept = require("litejs/accept").accept
