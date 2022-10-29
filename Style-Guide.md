@@ -14,7 +14,7 @@
 General Style Guide
 -------------------
 
- - Indent with tabs, align with spaces.
+ - Indent the start of the line with tabs, line up text within a line with spaces.
    <a name="ref-1" href="#note-1"><sup>[1]</sup></a>
  - Use no more than 5 levels of indentation.
    If you need more you should fix your code.
@@ -32,7 +32,7 @@ General Style Guide
  - Do not use spaces in file and directory names.
    Consider substituting a hyphen `-` where you would normally use spaces.
  - Split code into as many small files as makes sense.  
-   Merge distinct components into a single or a couple files in a [[build|Build]] step.
+   Merge distinct components into a single or a couple files in a [build](https://github.com/litejs/cli/wiki/build) step.
 
 
 JavaScript Style Guide
@@ -254,7 +254,8 @@ so that it's easier to track down where a fault occurs.
 
 ---
 
-> <a name="note-1" href="#ref-1"><sup>[1]</sup> ↵</a> With tabs everyone can decide their own indentation level. I like tab width 8.  
+> <a name="note-1" href="#ref-1"><sup>[1]</sup> ↵</a> Tabs let everyone pick how wide indentation level they need. I use tab-width 8. [[Link]][link1]  
 > <a name="note-2" href="#ref-2"><sup>[2]</sup> ↵</a> Final CSS size and performance is more important than small and cool source files.
 
+[link1]: https://www.reddit.com/r/javascript/comments/c8drjo/nobody_talks_about_the_real_reason_to_use_tabs/
 
