@@ -2,13 +2,19 @@
 [SUIT CSS]: https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md
 
 
-    All code in any code-base should look like a single person typed it,
-    no matter how many people contributed.
-    -- Rick Waldron
+    "Arguments over style are pointless.
+    There should be a style guide, and you should follow it."
+    -- Rebecca Murphey "Idiomatic JavaScript" 2012
 
-    Arguments over style are pointless.
-    There should be a style guide, and you should follow it.
-    -- Rebecca Murphey
+    "All code in any code-base should look like a single person typed it,
+    no matter how many people contributed."
+    -- Rick Waldron "Idiomatic JavaScript" 2011
+
+    "A style guide is about consistency.
+    Consistency with this style guide is important.
+    Consistency within a project is more important.
+    Consistency within one module or function is the most important."
+    -- Guido van Rossum "PEP 8 – Style Guide for Python Code" 2001
 
 
 General Style Guide
@@ -22,7 +28,7 @@ General Style Guide
    Break longer statements into sensible chunks,
    unless exceeding 80 columns significantly increases readability
    and does not hide information.  
-   However, never break user-visible strings such as printk messages,
+   However, never break user-visible strings such as `printk` messages,
    because that breaks the ability to grep for them.
  - Use double quotes, unless there are less escaping with single quotes.
  - Use UNIX-style newlines `\n`,
@@ -32,7 +38,7 @@ General Style Guide
  - Do not use spaces in file and directory names.
    Consider substituting a hyphen `-` where you would normally use spaces.
  - Split code into as many small files as makes sense.  
-   Merge distinct components into a single or a couple files in a [build](https://github.com/litejs/cli/wiki/build) step.
+   Merge distinct components into a single or a couple of files in a [build](https://github.com/litejs/cli/wiki/build) step.
 
 
 JavaScript Style Guide
@@ -42,14 +48,14 @@ JavaScript Style Guide
    uninitialized variables at the beginning on one line.
  - Use a leading dot when making long method chains.
  - Do not add semicolons at the end of each line.  
-   Semicolon is statement separator not statement terminator,
-   use it before `[`, `{` or `/` in the beginning of line.
+   A semicolon is a statement separator, not a statement terminator,
+   use it before `[`, `{` or `/` at the beginning of the line.
  - Do not use `that` to refer to an outer `this`.  
-   Use the name of the constructor instead (with first char lowercased).
+   Use the name of the constructor instead (with the first char lowercased).
  - Curly braces belong on the same line as the thing that necessitates them.
  - One space before `{`, after `;` in for loops, around binary operators `1 + 2`.
  - No space between unary operator and variable `i++`.
- - Indent the `switch` and its subordinate `case` in the same level
+ - Indent the `switch` and its subordinate `case` at the same level
    instead of double-indenting the `case` statements.
  - Use `lowerCamelCase` for method and variable names.
  - Use `UpperCamelCase` for constructor names.
@@ -112,9 +118,9 @@ CSS Style Guide
  - Comma-separated property values can be arranged across multiple lines.
  - One space before `{` and after `:`.
  - Related values and vendor-prefixed properties can be aligned with spaces.
- - Opening brace `{` on the same line as last selector.
- - Closing brace `}` on it's own line at same indentation level as selector.
- - A trailing semi-colon `;` after last declaration.
+ - Opening brace `{` on the same line as the last selector.
+ - Closing brace `}` on its own line at same indentation level as the selector.
+ - A trailing semi-colon `;` after the last declaration.
  - Use [SUIT CSS][] naming conventions.  
    Syntax: `[<namespace>-]<ComponentName>[-descendentName][--modifierName]`
  - Use shorthand properties where possible.
@@ -161,7 +167,7 @@ Explain why you made the changes, what changed are in the diff.
 Wrap it to about 72 characters or so.
 
  - Use the imperative, present tense: `Add`, not `Adding` or `Added`.
- - Specify the type of commit with a common verb in subject.  
+ - Specify the type of commit with a common verb in the subject.  
    Add, Document, Fix, Polish, Refactor, Remove, Update, Test, and so on.
  - Use optional `scope` to narrow down the working area.  
    build, ci, docs, style, test, ui/form
@@ -170,11 +176,11 @@ Wrap it to about 72 characters or so.
    ! ui: Use localStorage for session id  
    ! ui/sync: Replace http api with websocket
  - Do not end the subject line with a period.
- - Use lists for more than one item.
- - Put issue tracker references to the bottom of body.
+ - Lists can be used for more than a one item.
+ - Put issue tracker references to the bottom of the body.
 
-BREAKING CHANGES:
- - List all breaking changes in commit.
+BREAKING:
+ - List all breaking changes in the commit.
  - Replace `@` with `%` for plugins.
 
 Fix: #123
@@ -231,15 +237,15 @@ Certain tags are used in comments to assist in indexing common issues:
  - FIXME   to mark potential problematic code that requires special
            attention and/or review.
  - BUG     for founded bugs.
- - THANKS  for acknowledgments.
+ - THANKS  for the acknowledgments.
 
 There is a risk that tags accumulate over time; it is advisable to
 include the date and the tag owner in the comment to ease tracking.
 
 ```
 // TODO:2008-12-06:johnc: Add support for negative offsets.
-// While it is unlikely that we get a negative offset, it can
-// occur if the garbage collector runs out of space.
+// While it is unlikely that we get a negative offset,
+// it can occur if the garbage collector runs out of space.
 // THANKS: Ralf Holly - TODO or not TODO [http://www.approxion.com/?p=39]
 ```
 
