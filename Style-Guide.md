@@ -112,15 +112,14 @@ function a() {}
 CSS Style Guide
 ---------------
 
- - One selector per line, one rule per line.
- - Large blocks of single declarations can use a single-line format.
-   In this case, a space should be included after the opening brace and before the closing brace.
- - Comma-separated property values can be arranged across multiple lines.
- - One space before `{` and after `:`.
+ - One selector per line, one rule per line.  
+   Large blocks of single declarations can use a single-line format.
  - Related values and vendor-prefixed properties can be aligned with spaces.
+ - Arrange comma-separated values across multiple lines.
+ - One space before `{` and after `:`.
  - Opening brace `{` on the same line as the last selector.
  - Closing brace `}` on its own line at same indentation level as the selector.
- - A trailing semi-colon `;` after the last declaration.
+ - A trailing semi-colon `;` after each declaration.
  - Use [SUIT CSS][] naming conventions.  
    Syntax: `[<namespace>-]<ComponentName>[-descendentName][--modifierName]`
  - Use shorthand properties where possible.
