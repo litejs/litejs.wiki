@@ -122,6 +122,8 @@ CSS Style Guide
  - A trailing semi-colon `;` after each declaration.
  - Use [SUIT CSS][] naming conventions.  
    Syntax: `[<namespace>-]<ComponentName>[-descendentName][--modifierName]`
+ - `.is-` prefixed global modifiers should have a style only when combined with a component.  
+   E.g. `.is-error` alone has no style, `.Btn.is-error` has one style, and `.Message.is-error` has a different style.
  - Use shorthand properties where possible.
  - Do not use ID selectors.
  - Use class names that are as short as possible but as long as necessary.  
