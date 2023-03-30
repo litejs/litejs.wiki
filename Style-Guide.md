@@ -124,6 +124,8 @@ CSS Style Guide
    Syntax: `[<namespace>-]<ComponentName>[-descendentName][--modifierName]`
  - `.is-` prefixed global modifiers should have a style only when combined with a component.  
    E.g. `.is-error` alone has no style, `.Btn.is-error` has one style, and `.Message.is-error` has a different style.
+ - Use different classes for UI structure, skin, and function.  
+   No `.js-` prefixed classes in CSS files, these are used for functionality in JavaScript files.
  - Use shorthand properties where possible.
  - Do not use ID selectors.
  - Use class names that are as short as possible but as long as necessary.  
