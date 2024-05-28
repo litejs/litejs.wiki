@@ -35,7 +35,7 @@ General Style Guide
    and a newline character as the last character of a file.
  - Do not include trailing whitespace on any lines.
    Do not indent empty lines.
- - Do not use spaces in file and directory names.
+ - Do not use spaces in file and directory names.  
    Consider substituting a hyphen `-` where you would normally use spaces.
  - Split code into as many small files as makes sense.  
    Merge distinct components into a single or a couple of files in a [build](https://github.com/litejs/cli/wiki/build) step.
@@ -237,8 +237,7 @@ Tags
 Certain tags are used in comments to assist in indexing common issues:
 
  - TODO    to indicate planned enhancements.
- - FIXME   to mark potential problematic code that requires special
-           attention and/or review.
+ - FIXME   to mark potential problematic code that requires special attention and/or review.
  - BUG     for founded bugs.
  - THANKS  for the acknowledgments.
 
@@ -249,7 +248,7 @@ include the date and the tag owner in the comment to ease tracking.
 // TODO:2008-12-06:johnc: Add support for negative offsets.
 // While it is unlikely that we get a negative offset,
 // it can occur if the garbage collector runs out of space.
-// THANKS: Ralf Holly - TODO or not TODO [http://www.approxion.com/?p=39]
+// THANKS: Ralf Holly "TODO or not TODO" 2008 [http://www.approxion.com/?p=39]
 ```
 
 
