@@ -35,9 +35,6 @@ git config --global credential.helper store
 # ... or cache for an hour
 git config --global credential.helper 'cache --timeout=3600'
 
-# specify whether annotated tags should be GPG signed
-git config --global tag.forceSignAnnotated true
-
 # Fail if any of the committed submodule changes haven’t been pushed
 git config --global push.recurseSubmodules check
 ```
@@ -55,6 +52,15 @@ and work stuff in `~/code/company-1`.
 mkdir -p ~/code/company-1
 git config --global includeIf.'gitdir:~/code/company-1/**'.path '~/code/company-1/gitconfig'
 git config --file ~/code/company-1/gitconfig user.email my@company.email
+
+# Specify which public SSH key to use for signing
+git config --file ~/code/company-1/gitconfig user.signingkey ~/.ssh/examplekey.pub
+
+# Sign commits
+git config --file ~/code/company-1/gitconfig gpg.format ssh
+
+# Sign annotated tags
+git config --file ~/code/company-1/gitconfig tag.forceSignAnnotated true
 
 # Use different key
 git config --file ~/code/company-1/gitconfig core.sshCommand "ssh -i ~/.ssh/id_ed25519_company-1 -F /dev/null"
