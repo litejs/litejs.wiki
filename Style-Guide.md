@@ -30,7 +30,7 @@ General Style Guide
    and does not hide information.  
    However, never break user-visible strings such as `printk` messages,
    because that breaks the ability to grep for them.
- - Use double quotes, unless there are less escaping with single quotes.
+ - Use "double quotes", unless 'single quotes' can avoid escaping.
  - Use UNIX-style newlines `\n`,
    and a newline character as the last character of a file.
  - Do not include trailing whitespace on any lines.

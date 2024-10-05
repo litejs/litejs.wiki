@@ -50,20 +50,23 @@ and work stuff in `~/code/company-1`.
 ```sh
 # Set up a new company
 mkdir -p ~/code/company-1
-git config --global includeIf.'gitdir:~/code/company-1/**'.path '~/code/company-1/gitconfig'
-git config --file ~/code/company-1/gitconfig user.email my@company.email
+git config --global includeIf.'gitdir:~/code/company-1/**'.path '~/code/company-1/_gitconfig'
+git config --file ~/code/company-1/_gitconfig user.email my@company.email
 
 # Specify which public SSH key to use for signing
-git config --file ~/code/company-1/gitconfig user.signingkey ~/.ssh/examplekey.pub
+git config --file ~/code/company-1/_gitconfig user.signingkey ~/.ssh/examplekey.pub
+git config --file ~/code/company-1/_gitconfig gpg.format ssh
+git config --file ~/code/company-1/_gitconfig gpg.ssh.allowedSignersFile ~/code/company-1/_allowed_signers
+echo "my@company.email valid-after="20220101" ssh-ed25519 AAAAC3Nza...EXM my@laptop" >> ~/code/company-1/_allowed_signers
 
 # Sign commits
-git config --file ~/code/company-1/gitconfig gpg.format ssh
+git config --file ~/code/company-1/_gitconfig commit.gpgsign true
 
 # Sign annotated tags
-git config --file ~/code/company-1/gitconfig tag.forceSignAnnotated true
+git config --file ~/code/company-1/_gitconfig tag.gpgsign true
 
 # Use different key
-git config --file ~/code/company-1/gitconfig core.sshCommand "ssh -i ~/.ssh/id_ed25519_company-1 -F /dev/null"
+git config --file ~/code/company-1/_gitconfig core.sshCommand "ssh -i ~/.ssh/id_ed25519_company-1 -F /dev/null"
 
 # NOTE: includeIf is executed only in repos matching ~/code/company-1/**, not in ~/code/company-1/ itself
 ```
